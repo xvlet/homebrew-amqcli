@@ -5,12 +5,12 @@
 class Amqcli < Formula
   desc "ActiveMQ TUI Client - Manage and monitor ActiveMQ queues and messages via terminal"
   homepage "https://github.com/xvlet/amqcli"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/xvlet/amqcli/releases/download/v0.1.2/amqcli_darwin_amd64.tar.gz"
-      sha256 "b2f7ea0edbf4773a4c59672a9b3b6199c3711aa822faa07a873c1ee937c92c2b"
+      url "https://github.com/xvlet/amqcli/releases/download/v0.1.3/amqcli_darwin_amd64.tar.gz"
+      sha256 "c04f3ef3fb7786f79fe38d033ec7c64d9cac877a4c57aee7d11f59a83e896a58"
 
       define_method(:install) do
         bin.install "amqcli"
@@ -18,8 +18,8 @@ class Amqcli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/xvlet/amqcli/releases/download/v0.1.2/amqcli_darwin_arm64.tar.gz"
-      sha256 "623f9847799d3488aecc59dcb1ef46b1bfa64e73ca98eff099cfd081514aae0c"
+      url "https://github.com/xvlet/amqcli/releases/download/v0.1.3/amqcli_darwin_arm64.tar.gz"
+      sha256 "ad58988328f27f96375b0bafedf8bf227e86e651fa94f245f1f3e449da6e4994"
 
       define_method(:install) do
         bin.install "amqcli"
@@ -30,16 +30,16 @@ class Amqcli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/xvlet/amqcli/releases/download/v0.1.2/amqcli_linux_amd64.tar.gz"
-      sha256 "fe73361b6da8cc636ae73360c7f937b8c79c32f37a12b193817d4989ab632eba"
+      url "https://github.com/xvlet/amqcli/releases/download/v0.1.3/amqcli_linux_amd64.tar.gz"
+      sha256 "aeaa340ef85bd2832f3942b5b8a5bdec2ca36a9cadc17187d1ba176fe3e3b253"
       define_method(:install) do
         bin.install "amqcli"
         (etc/"amqcli").install "config.yml"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/xvlet/amqcli/releases/download/v0.1.2/amqcli_linux_arm64.tar.gz"
-      sha256 "13fd3666c58ff973655d24fdd8ba05ac837e4a249b2b10be276579f207d03599"
+      url "https://github.com/xvlet/amqcli/releases/download/v0.1.3/amqcli_linux_arm64.tar.gz"
+      sha256 "e3e30c63378e9f2550a63fd7b927a2b3c6932d465b965c56a5ce0dcb8ff34724"
       define_method(:install) do
         bin.install "amqcli"
         (etc/"amqcli").install "config.yml"
